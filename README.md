@@ -201,6 +201,8 @@ Allows operators to look up orders and inspect their details, including order st
 
 Provides a live interface for running concurrency and data-integrity checks against the API:
 
+> Note: This screen is just added to simulate the scenarios specified in the hackathon.
+
 - **Last-unit race:** Two requests with different idempotency keys compete for the final available unit.
 - **Overlapping retry:** Concurrent requests with the same key and payload create or replay one order without duplicate reservation.
 - **Changed retry payload:** Reusing an idempotency key with different items or quantities is rejected.
