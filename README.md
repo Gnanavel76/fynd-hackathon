@@ -45,7 +45,7 @@ Create a PostgreSQL database named `fynd`.
 
 **2. Configure the backend**
 
-Update the datbase url in `backend/.env`:
+Update the database url in `backend/.env`:
 
 ```env
 DATABASE_URL=postgres://your_username:your_password@localhost:5432/fynd
