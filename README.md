@@ -2,6 +2,12 @@
 
 A transactional order and inventory reservation service that prevents overselling, handles concurrent requests, supports idempotent order creation, and ensures safe order cancellation.
 
+### Demo
+
+https://github.com/user-attachments/assets/defbf378-8372-47a5-90ca-a9679108c2aa
+
+
+
 ## 1. How to run the app?
 
 ### Option A: Run with Docker
